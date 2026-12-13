@@ -167,31 +167,7 @@ ticket management with intelligent automation and conversational AI.
 
 ---
 
-### 📹 QuickMeet – Real-Time Video Conferencing Application
 
-**Tech Stack:** Node.js, Express.js, WebRTC, Socket.io, 
-MongoDB, JavaScript
-
-- Real-time peer-to-peer video and audio communication
-- Screen sharing and instant messaging
-- Room-based meeting management
-- WebSocket-based signaling
-- REST API and database integration
-
----
-
-### 📈 StockEdge – Stock Trading Platform
-
-**Tech Stack:** React.js, Node.js, Express.js, MongoDB, 
-JWT, Material UI, Chart.js
-
-- Secure user authentication
-- Stock buy and sell functionality
-- Portfolio management
-- Interactive stock data visualization
-- RESTful APIs for trading operations
-
----
 
 ## 💼 Professional Experience
 
